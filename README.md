@@ -16,9 +16,9 @@ Part of the **[Backpack Travel](https://backpack.travel/)** independent travel e
 
 | Tool | Description |
 |---|---|
-| `create_travel_map` | Create a zero-API-key interactive 3D travel map with exact pins or auto-geocoded OpenStreetMap place names (`places[]` prevents coordinate hallucinations), 12 artistic map styles, 3D mountain terrain, auto-tour flyover, shareable short link, embed `&lt;iframe>`, and mobile deep link. |
-| `create_route_map` | Generate an interactive 3D multi-stop route URL and embed `&lt;iframe>` for `car`, `scooter`, `bike`, or `foot` profiles. |
-| `create_embed_widget` | Generate ready-to-paste HTML/JS embed code (`&lt;backmaps-map>` Web Component or `BackmapsEmbed.create()`) for static HTML, React/Next.js, Vue/Nuxt, Svelte, WordPress, or Tilda. |
+| `create_travel_map` | Create a zero-API-key interactive 3D travel map with exact pins or auto-geocoded OpenStreetMap place names (`places[]` prevents coordinate hallucinations), 12 artistic map styles, 3D mountain terrain, auto-tour flyover, shareable short link, embed `<iframe>`, and mobile deep link. |
+| `create_route_map` | Generate an interactive 3D multi-stop route URL and embed `<iframe>` for `car`, `scooter`, `bike`, or `foot` profiles. |
+| `create_embed_widget` | Generate ready-to-paste HTML/JS embed code (`<backmaps-map>` Web Component or `BackmapsEmbed.create()`) for static HTML, React/Next.js, Vue/Nuxt, Svelte, WordPress, or Tilda. |
 | `open_voice_command` | Generate a hands-free voice map command link for Backmaps Web (`/map?voice=...`) and Android/iOS (`backmaps://`). |
 
 ---
@@ -70,12 +70,12 @@ curl -X POST https://api.backmaps.app/mcp \
 - **14 languages:** `en`, `ru`, `zh`, `es`, `fr`, `pt`, `de`, `ar`, `ja`, `ko`, `it`, `tr`, `hi`, `fa`
 - **Zero-JS Embed Example:**
 ```html
-&lt;script src="https://backmaps.app/embed.js" defer>&lt;/script>
-&lt;backmaps-map
+<script src="https://backmaps.app/embed.js" defer></script>
+<backmaps-map
   lat="13.7465" lng="100.4930" zoom="14"
   preset="classic" theme="dark" view3d="1"
   title="Bangkok Old Town" height="420px"
->&lt;/backmaps-map>
+></backmaps-map>
 ```
 
 ---
