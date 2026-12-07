@@ -1,10 +1,10 @@
 # Backmaps MCP Server (`app.backmaps/backmaps-mcp`)
 
-Official **Model Context Protocol (MCP)** remote server and embed guide for **[Backmaps](https://backmaps.app/)** — free, zero-API-key 3D travel maps, multi-day route planning, GPX/KML studio, and interactive website embeds built on OpenStreetMap and Protomaps.
+Official **Model Context Protocol (MCP)** remote server and embed guide for **[Backmaps](https://backmaps.app/)** — free, zero-API-key interactive world travel maps, multi-day route planning, GPX/KML studio, and website embeds built on OpenStreetMap and Protomaps.
 
 Part of the **[Backpack Travel](https://backpack.travel/)** independent travel ecosystem.
 
-- **Official MCP Registry:** `app.backmaps/backmaps-mcp` (`v2.8.0`) — [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0.1/servers?search=backmaps)
+- **Official MCP Registry:** `app.backmaps/backmaps-mcp` (`v2.8.1`) — [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0.1/servers?search=backmaps)
 - **Remote MCP Endpoint (Streamable HTTP):** `https://api.backmaps.app/mcp`
 - **No API key / no billing required** — free out of the box
 - **Docs & Interactive Builder:** [backmaps.app/api](https://backmaps.app/api/) · [backmaps.app/docs](https://backmaps.app/docs/)
@@ -16,8 +16,8 @@ Part of the **[Backpack Travel](https://backpack.travel/)** independent travel e
 
 | Tool | Description |
 |---|---|
-| `create_travel_map` | Create a zero-API-key interactive 3D travel map with exact pins or auto-geocoded OpenStreetMap place names (`places[]` prevents coordinate hallucinations), 12 artistic map styles, 3D mountain terrain, auto-tour flyover, shareable short link, embed `<iframe>`, and mobile deep link. |
-| `create_route_map` | Generate an interactive 3D multi-stop route URL and embed `<iframe>` for `car`, `scooter`, `bike`, or `foot` profiles. |
+| `create_travel_map` | Create a zero-API-key interactive travel map with exact pins or auto-geocoded OpenStreetMap place names (`places[]` prevents coordinate hallucinations), 12 artistic map styles, mountain terrain, auto-tour flyover, shareable short link, embed `<iframe>`, and mobile deep link. |
+| `create_route_map` | Generate an interactive multi-stop route URL and embed `<iframe>` for `car`, `scooter`, `bike`, or `foot` profiles. |
 | `create_embed_widget` | Generate ready-to-paste HTML/JS embed code (`<backmaps-map>` Web Component or `BackmapsEmbed.create()`) for static HTML, React/Next.js, Vue/Nuxt, Svelte, WordPress, or Tilda. |
 | `open_voice_command` | Generate a hands-free voice map command link for Backmaps Web (`/map?voice=...`) and Android/iOS (`backmaps://`). |
 
@@ -66,14 +66,14 @@ curl -X POST https://api.backmaps.app/mcp \
 ## Map Styles & Highlights
 
 - **12 visual presets:** `classic`, `medieval`, `starship`, `atlas70`, `comic`, `diorama`, `blueprint`, `pirate`, `eco`, `retro`, `mono`, `ribbon` (plus `light`/`dark` themes)
-- **3D Mountain Relief:** interactive WebGL 3D terrain (`view3d=1&relief3d=1`)
+- **Mountain Relief & Terrain:** interactive elevation & hillshade visualization
 - **14 languages:** `en`, `ru`, `zh`, `es`, `fr`, `pt`, `de`, `ar`, `ja`, `ko`, `it`, `tr`, `hi`, `fa`
 - **Zero-JS Embed Example:**
 ```html
 <script src="https://backmaps.app/embed.js" defer></script>
 <backmaps-map
   lat="13.7465" lng="100.4930" zoom="14"
-  preset="classic" theme="dark" view3d="1"
+  preset="classic" theme="dark"
   title="Bangkok Old Town" height="420px"
 ></backmaps-map>
 ```
