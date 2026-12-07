@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "backmaps": {
+      "serverUrl": "https://api.backmaps.app/mcp",
+      "url": "https://api.backmaps.app/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}
