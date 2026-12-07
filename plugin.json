@@ -1,0 +1,13 @@
+{
+  "name": "backmaps",
+  "version": "2.8.1",
+  "description": "Free zero-API-key interactive world travel maps, multi-stop routes, and embeddable map widgets via Backmaps MCP (https://api.backmaps.app/mcp).",
+  "author": "Backpack Travel & Backmaps",
+  "homepage": "https://backmaps.app",
+  "repository": "https://github.com/backpack-travel/backmaps-mcp",
+  "license": "MIT",
+  "mcpServers": "mcp_config.json",
+  "skills": [
+    "skills/backmaps"
+  ]
+}
