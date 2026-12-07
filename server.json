@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.backmaps/backmaps-mcp",
-  "title": "Backmaps — Free 3D Travel Maps & Route Planner",
-  "description": "Free zero-API-key 3D travel maps, multi-stop routes, 12 map styles & embed widgets on OpenStreetMap.",
-  "version": "2.8.0",
+  "title": "Backmaps — Free World Travel Maps & Route Planner",
+  "description": "Free zero-API-key travel maps, multi-stop routes, 12 styles & embed widgets on OpenStreetMap.",
+  "version": "2.8.1",
   "websiteUrl": "https://backmaps.app",
   "repository": {
     "url": "https://github.com/backpack-travel/backmaps-mcp",
