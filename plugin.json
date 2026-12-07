@@ -1,13 +1,18 @@
 {
   "name": "backmaps",
+  "displayName": "Backmaps",
   "version": "2.8.1",
-  "description": "Free zero-API-key interactive world travel maps, multi-stop routes, and embeddable map widgets via Backmaps MCP (https://api.backmaps.app/mcp).",
-  "author": "Backpack Travel & Backmaps",
+  "description": "Free zero-API-key interactive world travel maps, multi-day routes, and embeddable map widgets on OpenStreetMap.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Backpack Travel & Backmaps",
+    "url": "https://backpack.travel"
+  },
   "homepage": "https://backmaps.app",
   "repository": "https://github.com/backpack-travel/backmaps-mcp",
-  "license": "MIT",
-  "mcpServers": "mcp_config.json",
-  "skills": [
-    "skills/backmaps"
+  "suggestedPrompts": [
+    "Create a 2-day Bangkok travel map with temples, street food spots, and a scooter route",
+    "Build an embeddable map widget for my website showing 3 surf beaches in Bali",
+    "Plan a scenic multi-stop road trip route across northern Thailand with stops"
   ]
 }
