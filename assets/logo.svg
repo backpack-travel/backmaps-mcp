@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <style>
+    .pin { fill: #0F172A; }
+    .sh1 { fill: rgba(15, 23, 42, 0.22); }
+    .sh2 { fill: rgba(15, 23, 42, 0.38); }
+    @media (prefers-color-scheme: dark) {
+      .pin { fill: #FFFFFF; }
+      .sh1 { fill: rgba(56, 189, 248, 0.24); }
+      .sh2 { fill: rgba(125, 211, 252, 0.42); }
+    }
+  </style>
+  <ellipse cx="32" cy="60.1" rx="14" ry="2.9" class="sh1" />
+  <ellipse cx="32" cy="60.1" rx="7.2" ry="1.55" class="sh2" />
+  <g transform="translate(0 -2.4)">
+    <path
+      class="pin"
+      d="M13.53 19.01A21 21 0 1 1 46.85 43.85L32 58.7L17.15 43.85A21 21 0 0 1 11.08 27.17L32 48.09L41.55 38.55A13.5 13.5 0 1 0 19.21 24.69Z"
+    />
+    <path d="M27.33 32.67A6.6 6.6 0 1 1 36.67 32.67L32 37.33Z" fill="#0095D9" />
+  </g>
+</svg>
