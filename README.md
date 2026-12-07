@@ -1,13 +1,14 @@
 # Backmaps MCP Server (`app.backmaps/backmaps-mcp`)
 
-Official **Model Context Protocol (MCP)** remote server and embed guide for **[Backmaps](https://backmaps.app/)** — free, zero-API-key interactive world travel maps, multi-day route planning, GPX/KML studio, and website embeds built on OpenStreetMap and Protomaps.
+Official **Model Context Protocol (MCP)** remote server, Antigravity plugin bundle, and Embed SDK documentation for **[Backmaps](https://backmaps.app/)** — free, zero-API-key interactive world travel maps, multi-day route planning, GPX/KML studio, and website embeds built on OpenStreetMap and Protomaps.
 
 Part of the **[Backpack Travel](https://backpack.travel/)** independent travel ecosystem.
 
 - **Official MCP Registry:** `app.backmaps/backmaps-mcp` (`v2.8.1`) — [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0.1/servers?search=backmaps)
 - **Remote MCP Endpoint (Streamable HTTP):** `https://api.backmaps.app/mcp`
 - **No API key / no billing required** — free out of the box
-- **Docs & Interactive Builder:** [backmaps.app/api](https://backmaps.app/api/) · [backmaps.app/docs](https://backmaps.app/docs/)
+- **Docs in this repo:** [Embed SDK Guide (`docs/embed-sdk.md`)](./docs/embed-sdk.md) · [Maps, URL Protocol & API (`docs/maps-and-api.md`)](./docs/maps-and-api.md)
+- **Live Playground & Docs:** [backmaps.app/api](https://backmaps.app/api/) · [backmaps.app/docs](https://backmaps.app/docs/)
 - **Machine-Readable Specs:** [`llms.txt`](https://backmaps.app/llms.txt) · [`llms-full.txt`](https://backmaps.app/llms-full.txt) · [`openapi.json`](https://backmaps.app/openapi.json)
 
 ---
@@ -60,6 +61,13 @@ curl -X POST https://api.backmaps.app/mcp \
   -H "Accept: application/json, text/event-stream" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
 ```
+
+---
+
+## Documentation
+
+- **[Embed SDK v2.8.1 Guide (`docs/embed-sdk.md`)](./docs/embed-sdk.md)** — `<iframe>`, `<backmaps-map>` Web Component, `BackmapsEmbed.create()` JS API, rich popups/balloons, clustering, shapes, routes, GPX, and `postMessage` events.
+- **[Maps, Routing & API Reference (`docs/maps-and-api.md`)](./docs/maps-and-api.md)** — 12 map presets, 14 languages, URL protocol (`?p=`, `?q=`, `?from=&via=&to=`, `?s=`), native MapLibre `style.json`, oEmbed, and OpenAPI.
 
 ---
 
