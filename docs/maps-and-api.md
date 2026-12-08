@@ -75,5 +75,5 @@ Maps saved via the interactive builder (`/builder`) or MCP tools get a compact s
 
 ## 5. Travel Ecosystem
 
-- **Backmaps Web App & Route Planner:** [https://backmaps.app/map/](https://backmaps.app/map/) (GPX/KML/KMZ/GeoJSON import, avoid zones, live weather, A4/PDF print)
+- **Backmaps Interactive Web App:** [https://backmaps.app/map/](https://backmaps.app/map/) (GPX/KML/KMZ/GeoJSON import, avoid zones, live weather, A4/PDF print)
 - **Backpack Travel (Destination Guides, Borders, Visas & eSIM):** [https://backpack.travel/](https://backpack.travel/)
