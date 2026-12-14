@@ -88,6 +88,18 @@ curl -X POST https://api.backmaps.app/mcp \
 
 ---
 
+## WordPress Plugin (`Backmaps – Interactive Maps & Travel Routes`)
+
+Native zero-API-key WordPress plugin with a **Gutenberg block** (`backmaps/map`), **`[backmaps]` shortcode**, 12 visual map styles (`classic` default), 3D buildings & terrain toggles, point-to-point routing (`car` / `foot` / `bike` / `scooter`), saved Backmaps share links, and a `Settings → Backmaps` admin defaults page.
+
+- **Plugin source:** [`wordpress-plugin/backmaps/`](./wordpress-plugin/backmaps/) (GPLv2 or later, tested on WordPress 7.2 / PHP 8.4)
+- **Example shortcode:**
+```text
+[backmaps from="Tbilisi" to="Yerevan" via="Dilijan" profile="car" height="500"]
+```
+
+---
+
 ## Links
 
 - **Backmaps App:** [https://backmaps.app](https://backmaps.app/)

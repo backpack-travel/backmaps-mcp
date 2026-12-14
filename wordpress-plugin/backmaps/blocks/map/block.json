@@ -1,0 +1,108 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "backmaps/map",
+  "version": "1.0.0",
+  "title": "Backmaps Map",
+  "category": "embed",
+  "icon": "location-alt",
+  "description": "Embed a free zero-API-key interactive Backmaps world map, place marker, 3D terrain, or multi-stop route.",
+  "keywords": [ "map", "backmaps", "travel", "route", "gps", "osm", "location" ],
+  "textdomain": "backmaps",
+  "supports": {
+    "html": false,
+    "align": [ "wide", "full" ]
+  },
+  "attributes": {
+    "mode": {
+      "type": "string",
+      "default": "place"
+    },
+    "lat": {
+      "type": "string",
+      "default": "41.0082"
+    },
+    "lng": {
+      "type": "string",
+      "default": "28.9784"
+    },
+    "zoom": {
+      "type": "string",
+      "default": "13"
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "desc": {
+      "type": "string",
+      "default": ""
+    },
+    "open": {
+      "type": "boolean",
+      "default": false
+    },
+    "from": {
+      "type": "string",
+      "default": ""
+    },
+    "to": {
+      "type": "string",
+      "default": ""
+    },
+    "via": {
+      "type": "string",
+      "default": ""
+    },
+    "profile": {
+      "type": "string",
+      "default": "car"
+    },
+    "share": {
+      "type": "string",
+      "default": ""
+    },
+    "preset": {
+      "type": "string",
+      "default": "classic"
+    },
+    "theme": {
+      "type": "string",
+      "default": "light"
+    },
+    "layer": {
+      "type": "string",
+      "default": "vector"
+    },
+    "lang": {
+      "type": "string",
+      "default": "auto"
+    },
+    "height": {
+      "type": "number",
+      "default": 460
+    },
+    "radius": {
+      "type": "number",
+      "default": 16
+    },
+    "scroll": {
+      "type": "boolean",
+      "default": false
+    },
+    "view3d": {
+      "type": "boolean",
+      "default": false
+    },
+    "relief3d": {
+      "type": "boolean",
+      "default": false
+    },
+    "credit": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "editorScript": "backmaps-block-editor",
+  "style": "backmaps-style"
+}
