@@ -1,5 +1,7 @@
 # Backmaps MCP Server (`app.backmaps/backmaps-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-backpack-travel-backmaps-mcp-60ca6f0e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-backpack-travel-backmaps-mcp-60ca6f0e)
+
 Official **Model Context Protocol (MCP)** remote server, Antigravity plugin bundle, and Embed SDK documentation for **[Backmaps](https://backmaps.app/)** — free, zero-API-key interactive world travel maps, multi-day route planning, GPX/KML studio, and website embeds built on OpenStreetMap and Protomaps.
 
 Part of the **[Backpack Travel](https://backpack.travel/)** independent travel ecosystem.
